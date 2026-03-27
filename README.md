@@ -50,6 +50,7 @@ Aqui você vai encontrar meus projetos, estudos e experimentos enquanto evoluo c
 
 ## 📫 Contato
 
+- LinkedIn: https://www.linkedin.com/in/joaorikelme1
 - GitHub: https://github.com/joaorikelme1
 
 ---
